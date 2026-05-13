@@ -1,0 +1,30 @@
+# Build artifacts
+/target/
+/build/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE files
+.classpath
+.project
+.settings/
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules/
+.maven/
+
+# Database
+*.db
